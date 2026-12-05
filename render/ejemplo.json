@@ -1,0 +1,4 @@
+{"paleta":"rojo","musica":{"semilla":11,"tempo":124},"escenas":[
+{"tipo":"titulo","lineas":["5 cosas que","NO puedo comer"],"subtitulo":"en la posada","disfraz":"gorro_santa","expresion":"sorprendido","duracion":3},
+{"tipo":"tarjeta","etiqueta":"#1 CHOCOLATE","lineas":["Chocolate y champurrado: tóxicos para perros"],"disfraz":"gorro_santa","expresion":"enojado","duracion":3},
+{"tipo":"cierre","lineas":["Sigue a","@shitxuia"],"subtitulo":"y cuida a tu perrito","disfraz":"gorro_santa","duracion":3}]}

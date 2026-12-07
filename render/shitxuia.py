@@ -180,7 +180,7 @@ def gradient(c1, c2):
     return _GR[k].copy()
 
 def paws(img, t, color):
-    d = ImageDraw.Draw(img, "RGBA")
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     for i in range(10):
         x = (i * 211 + 90) % W
         y = (H + 200 - ((t * 120 + i * 260) % (H + 400)))
@@ -189,6 +189,7 @@ def paws(img, t, color):
         for dx, dy in [(-1.0, -1.3), (-0.35, -1.75), (0.35, -1.75), (1.0, -1.3)]:
             rr = r * 0.38
             d.ellipse([x + dx * r - rr, y + dy * r - rr, x + dx * r + rr, y + dy * r + rr], fill=c)
+    img.alpha_composite(layer)
 
 def zzz(img, t, bx=780, by=780):
     d = ImageDraw.Draw(img)
@@ -300,7 +301,7 @@ def draw_scene(sc, t, pal, scene_index):
             b = ease_back((t - 0.5 - k * 0.45) / 0.5)
             if b <= 0: continue
             layer = Image.new("RGBA", img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(layer)
-            fo, lo = fit_font(dl, [op], FB, 66, W - 300, 1)
+            fo, lo = fit_font(dl, [op], FB, 66, W - 430, 1)
             x0 = 110 + (1 - b) * -600
             dl.rounded_rectangle([x0, y, x0 + W - 220, y + 130], 65, fill=(255, 255, 255, 240))
             dl.rounded_rectangle([x0 + 14, y + 14, x0 + 116, y + 116], 51, fill=tuple(accent) + (255,))

@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Shitxuia: convierte un guion JSON en un video vertical animado (1080x1920, 30 fps) con música original.
 
-Uso:  python3 render/shitxuia.py guion.json salida.mp4
+Uso:  python3 render/shitxuia.py guion.json salida.mp4 [--voz narracion.mp3]
+      Además del video escribe salida.jpg: la portada (primer cuadro), para usarla como miniatura.
+      El primer cuadro ya muestra la escena 1 completa (sin fundido a blanco), así la portada se ve en todas las redes.
+      Efectos de sonido automáticos según la escena y la expresión (whoosh, pop, ding, boing, gruñido, ronquido...).
+      Para quitarlos: "efectos": false en el guion. --voz mezcla una narración y baja la música mientras habla.
 
 Formato del guion (ver render/ejemplo.json):
 {
@@ -361,8 +365,108 @@ def make_music(path, dur, semilla=1, tempo=118):
     st = np.repeat((out * 32767).astype(np.int16)[:, None], 2, axis=1)
     with wave.open(path, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes(st.tobytes())
 
+
+# ---------------- efectos de sonido (sintetizados aquí, sin derechos) ----------------
+PORTADA_ADELANTO = 1.4
+SR = 44100
+
+def _env(n, attack=0.005, decay=6.0):
+    tt = np.arange(n) / SR
+    return np.minimum(1, tt / max(attack, 1e-4)) * np.exp(-tt * decay)
+
+def sfx(kind, seed=0):
+    rng = np.random.RandomState(seed)
+    if kind == "whoosh":
+        n = int(0.35 * SR); tt = np.arange(n) / SR
+        noise = rng.randn(n); k = np.exp(-((tt - 0.17) / 0.09) ** 2)
+        sm = np.convolve(noise, np.ones(18) / 18, mode="same")
+        return 0.55 * sm * k
+    if kind == "pop":
+        n = int(0.09 * SR); tt = np.arange(n) / SR
+        f = 900 * np.exp(-tt * 30) + 300
+        return 0.6 * np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(n, 0.002, 40)
+    if kind == "ding":
+        n = int(0.7 * SR); tt = np.arange(n) / SR
+        return 0.35 * (np.sin(2 * np.pi * 1320 * tt) + 0.5 * np.sin(2 * np.pi * 2640 * tt)) * _env(n, 0.002, 5)
+    if kind == "boing":
+        n = int(0.45 * SR); tt = np.arange(n) / SR
+        f = 220 + 140 * np.sin(2 * np.pi * 9 * tt) * np.exp(-tt * 4)
+        return 0.5 * np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(n, 0.004, 5)
+    if kind == "sparkle":
+        out = np.zeros(int(0.8 * SR))
+        for i, fr in enumerate([1568, 1976, 2349, 3136]):
+            n = int(0.35 * SR); tt = np.arange(n) / SR; st = int(i * 0.07 * SR)
+            out[st:st + n] += 0.22 * np.sin(2 * np.pi * fr * tt) * _env(n, 0.002, 9)
+        return out
+    if kind == "silbido":  # sorpresa: silbido que sube
+        n = int(0.45 * SR); tt = np.arange(n) / SR
+        f = 600 + 1400 * tt / 0.45
+        return 0.3 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / 0.45)
+    if kind == "grr":  # enojo: gruñido grave
+        n = int(0.6 * SR); tt = np.arange(n) / SR
+        saw = 2 * ((90 * tt) % 1) - 1
+        mod = 0.6 + 0.4 * np.sin(2 * np.pi * 23 * tt)
+        return 0.35 * saw * mod * np.sin(np.pi * tt / 0.6)
+    if kind == "ronquido":
+        n = int(1.4 * SR); tt = np.arange(n) / SR
+        sm = np.convolve(rng.randn(n), np.ones(60) / 60, mode="same") * 3
+        return 0.5 * sm * np.clip(np.sin(2 * np.pi * 0.7 * tt), 0, 1) ** 2
+    if kind == "corazon":
+        return np.concatenate([0.5 * sfx("pop", seed) , np.zeros(int(0.08 * SR)), 0.5 * sfx("pop", seed + 1)])
+    return np.zeros(1)
+
+def sfx_events(scenes):
+    ev = []; t0 = 0.0
+    for si, sc in enumerate(scenes):
+        dur = float(sc.get("duracion", 4)); tipo = sc.get("tipo", "tarjeta"); ex = sc.get("expresion", "feliz")
+        first = si == 0
+        if first: ev.append((0.05, "sparkle"))
+        else: ev.append((t0, "whoosh"))
+        if tipo == "titulo" and not first: ev += [(t0 + 0.3, "boing"), (t0 + 0.45, "pop")]
+        if tipo == "tarjeta" and not first: ev += [(t0 + 0.12, "pop"), (t0 + 0.4, "pop")]
+        if tipo == "pov" and not first: ev.append((t0 + 0.35, "pop"))
+        if tipo == "opciones":
+            for k in range(len(sc.get("opciones", []))): ev.append((t0 + (0.6 if first else 0.55) + k * 0.45, "pop"))
+            ev.append((t0 + 1.85, "ding"))
+        if tipo == "cierre": ev.append((t0 + 0.45, "sparkle"))
+        if ex == "sorprendido": ev.append((t0 + 0.5, "silbido"))
+        elif ex == "enojado": ev.append((t0 + 0.4, "grr"))
+        elif ex == "enamorado": ev.append((t0 + 0.6, "corazon"))
+        elif ex == "dormido":
+            k = 0.6
+            while k < dur - 0.5: ev.append((t0 + k, "ronquido")); k += 1.6
+        t0 += dur
+    return ev
+
+def _read_wav(path):
+    with wave.open(path, "rb") as w:
+        a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32767
+        return a.reshape(-1, w.getnchannels()).mean(axis=1)
+
+def build_audio(music_wav, out_wav, scenes, total, efectos=True, voz=None):
+    mus = _read_wav(music_wav)
+    n = int((total + 0.5) * SR); mix = np.zeros(n)
+    m = mus[:n]; mix[:len(m)] += m * (0.55 if efectos else 1.0)
+    if efectos:
+        for i, (t, kind) in enumerate(sfx_events(scenes)):
+            snd = sfx(kind, i) * 1.5; st = int(t * SR)
+            if st >= n: continue
+            e = min(n, st + len(snd)); mix[st:e] += snd[:e - st]
+    if voz:
+        # voz opcional (mp3/wav): se baja la música mientras se oye
+        tmpv = out_wav + ".voz.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", voz, "-ac", "1", "-ar", str(SR), tmpv], check=True)
+        v = _read_wav(tmpv); v = v[:n]
+        env = np.convolve(np.abs(v), np.ones(4410) / 4410, mode="same") > 0.01
+        duck = np.ones(n); duck[:len(env)] = np.where(env, 0.35, 1.0)
+        mix *= duck; mix[:len(v)] += v * 1.1
+    peak = np.abs(mix).max() or 1
+    mix = mix / peak * 0.9
+    st = np.repeat((mix * 32767).astype(np.int16)[:, None], 2, axis=1)
+    with wave.open(out_wav, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(st.tobytes())
+
 # ---------------- render ----------------
-def render(spec, out_path, preview_dir=None):
+def render(spec, out_path, preview_dir=None, voz=None):
     pal = PALETAS.get(spec.get("paleta", "rosa"), PALETAS["rosa"])
     scenes = spec["escenas"]
     tmpdir = tempfile.mkdtemp(prefix="shx_")
@@ -371,14 +475,18 @@ def render(spec, out_path, preview_dir=None):
         dur = float(sc.get("duracion", 4)); n = int(round(dur * FPS))
         if preview_dir:
             draw_scene(sc, dur - 0.3, pal, si).convert("RGB").save(os.path.join(preview_dir, f"escena{si + 1}.jpg"), quality=88)
+            if si == 0:
+                draw_scene(sc, PORTADA_ADELANTO, pal, 0).convert("RGB").save(os.path.join(preview_dir, "portada.jpg"), quality=90)
             continue
         part = os.path.join(tmpdir, f"p{si}.mp4"); tmp = part + ".tmp.mp4"
         p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                               "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
         for fr in range(n):
             t = fr / FPS
-            img = draw_scene(sc, t, pal, si)
-            fade = min(1, t / 0.15, (dur - t) / 0.15)
+            # La primera escena arranca ya armada para que la portada (primer cuadro) muestre el video.
+            img = draw_scene(sc, t + PORTADA_ADELANTO if si == 0 else t, pal, si)
+            fade_in = 1 if si == 0 else t / 0.15
+            fade = min(1, fade_in, (dur - t) / 0.15) if si < len(scenes) - 1 else min(1, fade_in)
             if fade < 1:
                 img = Image.blend(Image.new("RGBA", img.size, (255, 255, 255, 255)), img, max(0, fade))
             p.stdin.write(img.convert("RGB").tobytes())
@@ -394,6 +502,11 @@ def render(spec, out_path, preview_dir=None):
     total = sum(float(s.get("duracion", 4)) for s in scenes)
     mus = spec.get("musica", {}); wav = os.path.join(tmpdir, "musica.wav")
     make_music(wav, total, int(mus.get("semilla", 1)), int(mus.get("tempo", 118)))
+    final_wav = os.path.join(tmpdir, "audio.wav")
+    build_audio(wav, final_wav, scenes, total, spec.get("efectos", True), voz)
+    wav = final_wav
+    # portada: el primer cuadro del video, también como JPG para la miniatura de YouTube
+    draw_scene(scenes[0], PORTADA_ADELANTO, pal, 0).convert("RGB").save(os.path.splitext(out_path)[0] + ".jpg", quality=90)
     tmp_out = out_path + ".tmp.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp_out], check=True)
@@ -406,5 +519,6 @@ if __name__ == "__main__":
         d = sys.argv[3] if len(sys.argv) > 3 else "."
         os.makedirs(d, exist_ok=True); render(spec, None, preview_dir=d)
     else:
-        render(spec, sys.argv[2])
+        voz = sys.argv[sys.argv.index("--voz") + 1] if "--voz" in sys.argv else None
+        render(spec, sys.argv[2], voz=voz)
     print("ok")

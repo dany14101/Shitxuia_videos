@@ -312,7 +312,7 @@ def draw_scene(sc, t, pal, scene_index):
             dl.text((x0 + 150, y + 65 - fo.size * 0.62), lo[0], font=fo, fill=(60, 40, 70))
             img.alpha_composite(layer); y += 160
         sc_ = ease_back((t - 0.3) / 0.7) * 0.72
-        if sc_ > 0.02: place_dog(img, dog(blink, disfraz, sc.get("expresion", "sorprendido")), W / 2, max(y + 330, 1480) + math.sin(t * 5) * 12, sc_)
+        if sc_ > 0.02: place_dog(img, dog(blink, disfraz, sc.get("expresion", "sorprendido")), W / 2, max(y + 300, 1390) + math.sin(t * 5) * 12, sc_)
         if t > 1.8:
             fc = font(FB, 64); pul = 1 + 0.05 * math.sin(t * 8)
             txt = sc.get("llamado", "¡Comenta tu respuesta!")

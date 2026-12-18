@@ -1,0 +1,11 @@
+{"escenario":"posada","disfraz":"gorro_santa","semilla":11,
+ "gancho":"POV: llegas a la posada y...",
+ "cierre":"Sígueme: mañana la parte 2",
+ "escenas":[
+  {"accion":"cae_del_cielo","dur":1.4},
+  {"accion":"curioso","dur":1.8,"texto":"¿Y los tamales?"},
+  {"accion":"come","dur":2.2,"objeto":"tamal","badge":"¡MÍOS!"},
+  {"accion":"sorprendido","dur":1.4,"badge":"¡LA TÍA!"},
+  {"accion":"pinata","dur":2.4,"texto":"Mejor rompo la piñata"},
+  {"accion":"guino","dur":1.8}
+ ]}

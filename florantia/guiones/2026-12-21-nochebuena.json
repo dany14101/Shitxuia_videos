@@ -1,0 +1,10 @@
+{"flor":"nochebuena","tema":"dato","recipiente":"maceta","semilla":21,
+ "gancho":"Lo rojo de la nochebuena NO son pétalos",
+ "cierre":"Sigue a Florantia: lunes, miércoles y viernes",
+ "escenas":[
+  {"accion":"florece","dur":2.2},
+  {"accion":"gira","dur":2.0,"texto":"Son hojas que se pintan de rojo: brácteas"},
+  {"accion":"acerca","dur":2.2,"texto":"Las flores de verdad son estos botoncitos amarillos","badge":"¡AQUÍ!"},
+  {"accion":"pregunta","dur":1.8,"texto":"¿Y de dónde es?"},
+  {"accion":"lluvia_petalos","dur":3.2,"texto":"¡Es mexicana! En náhuatl: cuetlaxóchitl","badge":"100% MÉXICO"}
+ ]}

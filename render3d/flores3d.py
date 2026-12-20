@@ -15,7 +15,7 @@ GUION (JSON)
   "recipiente": "maceta" | "florero",
   "semilla": 7,
   "gancho": "Texto de portada (máx. 8 palabras)",
-  "cierre": "Sigue a Florantia para más flores",   # tarjeta final (último 1.6 s)
+  "cierre": "Síguenos para ver más flores",   # tarjeta final (último 1.6 s)
   "escenas": [ {"accion": "florece", "dur": 2.2, "texto": "...", "badge": "¡MIRA!"}, ... ]
 }
 ACCIONES (dur sugerida en s):
@@ -458,7 +458,7 @@ import numpy as np
 from PIL import Image
 sys.path.insert(0, os.path.join(AQUI, "..", "render")); import shitxuia as S2
 W, H = 1080, 1920; TINTA = (40, 90, 60)
-GANCHO = GUION.get("gancho", ""); CIERRE = GUION.get("cierre", "Sigue a Florantia para más flores")
+GANCHO = GUION.get("gancho", ""); CIERRE = GUION.get("cierre", "Síguenos para ver más flores")
 DUR = NF / FPS
 ETIQ = {"dato": "DATO CURIOSO", "cuidado": "CUIDADOS", "especie": "CONOCE LA FLOR"}
 BADGE_COL = [(225, 60, 120), (60, 150, 95), (240, 130, 40), (150, 80, 200), (210, 40, 70)]

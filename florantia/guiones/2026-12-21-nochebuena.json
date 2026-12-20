@@ -1,6 +1,6 @@
 {"flor":"nochebuena","tema":"dato","recipiente":"maceta","semilla":21,
  "gancho":"Lo rojo de la nochebuena NO son pétalos",
- "cierre":"Sigue a Florantia: lunes, miércoles y viernes",
+ "cierre":"Síguenos para ver más flores",
  "escenas":[
   {"accion":"florece","dur":2.2},
   {"accion":"gira","dur":2.0,"texto":"Son hojas que se pintan de rojo: brácteas"},

@@ -1,79 +1,286 @@
 {
- "reglas": "Lunes = dato (DATO CURIOSO), miércoles = cuidado (CUIDADOS), viernes = especie (CONOCE LA FLOR). Toma el primer tema 'pendiente' del tipo del día, haz el video y cámbialo a 'hecho' con la fecha. Si se acaban, agrega temas nuevos verificando los datos en fuentes confiables antes de usarlos.",
+ "reglas": "Diario: lunes, jueves y domingo = dato; martes y viernes = cuidado; miércoles y sábado = especie. Toma el primer tema 'pendiente' del tipo del día, haz el video y cámbialo a 'hecho' con la fecha. Si se acaban, agrega temas nuevos verificando los datos en fuentes confiables antes de usarlos.",
  "temas": [
-  {"id": "d01", "tipo": "dato", "flor": "nochebuena", "estado": "hecho", "fecha": "2026-12-21",
-   "idea": "Lo rojo de la nochebuena no son pétalos: son brácteas (hojas). Las flores reales son los botoncitos amarillos del centro (ciatios). Es mexicana; en náhuatl cuetlaxóchitl."},
-  {"id": "d02", "tipo": "dato", "flor": "girasol", "estado": "pendiente",
-   "idea": "Los girasoles jóvenes siguen al sol de este a oeste durante el día y de noche se regresan al este. Ya adultos se quedan mirando al este."},
-  {"id": "d03", "tipo": "dato", "flor": "rosa", "estado": "pendiente",
-   "idea": "La rosa es pariente de la manzana, la fresa, la pera y el durazno: todas son de la familia de las rosáceas."},
-  {"id": "d04", "tipo": "dato", "flor": "tulipan", "estado": "pendiente",
-   "idea": "Los tulipanes siguen creciendo en el florero después de cortados (pueden crecer algunos centímetros) y se doblan buscando la luz."},
-  {"id": "d05", "tipo": "dato", "flor": "orquidea", "estado": "pendiente",
-   "idea": "La vainilla es el fruto de una orquídea, y es originaria de México (Totonacapan, Veracruz)."},
-  {"id": "d06", "tipo": "dato", "flor": "girasol", "estado": "pendiente",
-   "idea": "Un girasol no es una sola flor: el centro está formado por cientos de florecitas diminutas acomodadas en espiral."},
-  {"id": "d07", "tipo": "dato", "flor": "orquidea", "estado": "pendiente",
-   "idea": "Las orquídeas son una de las familias de plantas con flor más grandes del mundo: se conocen más de 25 mil especies."},
-  {"id": "d08", "tipo": "dato", "flor": "cempasuchil", "estado": "pendiente",
-   "idea": "El cempasúchil es originario de México y su nombre viene del náhuatl; se suele traducir como 'flor de veinte pétalos' (muchos pétalos)."},
-  {"id": "d09", "tipo": "dato", "flor": "tulipan", "estado": "pendiente",
-   "idea": "En Holanda, en el siglo XVII, algunos bulbos de tulipán se vendieron a precios altísimos: a esa fiebre se le llama 'tulipomanía'."},
-  {"id": "d10", "tipo": "dato", "flor": "lavanda", "estado": "pendiente",
-   "idea": "La lavanda es de la familia de la menta (lamiáceas) y a las abejas les encanta."},
-  {"id": "d11", "tipo": "dato", "flor": "margarita", "estado": "pendiente",
-   "idea": "La margarita, igual que el girasol, es de la familia de las asteráceas: su centro amarillo son muchas florecitas juntas."},
-  {"id": "d12", "tipo": "dato", "flor": "nochebuena", "estado": "pendiente",
-   "idea": "La nochebuena se pinta de rojo cuando los días son cortos y las noches largas (invierno): necesita muchas horas de oscuridad."},
-
-  {"id": "c01", "tipo": "cuidado", "flor": "nochebuena", "recipiente": "maceta", "estado": "pendiente",
-   "idea": "Para que tu nochebuena dure: riega solo cuando la tierra esté seca al tacto, sin encharcar; ponla con mucha luz pero sin sol directo y lejos de corrientes de aire frío."},
-  {"id": "c02", "tipo": "cuidado", "flor": "rosa", "recipiente": "florero", "estado": "pendiente",
-   "idea": "Corta los tallos en diagonal (más superficie para tomar agua) y cambia el agua del florero cada 2 días."},
-  {"id": "c03", "tipo": "cuidado", "flor": "tulipan", "recipiente": "florero", "estado": "pendiente",
-   "idea": "Quita las hojas que queden bajo el agua: se pudren y llenan el agua de bacterias que marchitan las flores."},
-  {"id": "c04", "tipo": "cuidado", "flor": "margarita", "recipiente": "florero", "estado": "pendiente",
-   "idea": "Aleja tus flores de la fruta: la fruta madura suelta etileno, un gas que las marchita más rápido."},
-  {"id": "c05", "tipo": "cuidado", "flor": "orquidea", "recipiente": "maceta", "estado": "pendiente",
-   "idea": "Orquídea: riega más o menos una vez por semana (por inmersión unos 10 minutos y deja escurrir bien), con luz brillante pero indirecta. El exceso de agua pudre sus raíces."},
-  {"id": "c06", "tipo": "cuidado", "flor": "girasol", "recipiente": "florero", "estado": "pendiente",
-   "idea": "Los girasoles toman mucha agua: ponlos en un florero alto con bastante agua y revisa el nivel diario."},
-  {"id": "c07", "tipo": "cuidado", "flor": "rosa", "recipiente": "florero", "estado": "pendiente",
-   "idea": "Si tus rosas se agachan: recorta el tallo bajo el agua y déjalas un rato en agua para que se rehidraten."},
-  {"id": "c08", "tipo": "cuidado", "flor": "lavanda", "recipiente": "maceta", "estado": "pendiente",
-   "idea": "La lavanda quiere mucho sol y poca agua: tierra que drene bien y riego solo cuando esté seca. El exceso de agua la mata."},
-  {"id": "c09", "tipo": "cuidado", "flor": "tulipan", "recipiente": "florero", "estado": "pendiente",
-   "idea": "No pongas tus flores junto a la ventana con sol directo, la estufa o la calefacción: el calor las marchita."},
-  {"id": "c10", "tipo": "cuidado", "flor": "cempasuchil", "recipiente": "maceta", "estado": "pendiente",
-   "idea": "Cempasúchil en maceta: sol pleno y quítale las flores secas para que siga sacando nuevas."},
-  {"id": "c11", "tipo": "cuidado", "flor": "margarita", "recipiente": "florero", "estado": "pendiente",
-   "idea": "Lava bien el florero con agua y jabón antes de usarlo: las bacterias que quedan acortan la vida de las flores."},
-  {"id": "c12", "tipo": "cuidado", "flor": "rosa", "recipiente": "florero", "estado": "pendiente",
-   "idea": "Usa agua a temperatura ambiente o fresca en el florero y corta 1-2 cm del tallo cada que cambies el agua."},
-
-  {"id": "e01", "tipo": "especie", "flor": "rosa", "estado": "pendiente",
-   "idea": "Conoce la rosa: hay miles de variedades; se cultiva desde hace miles de años; tip: necesita sol varias horas al día."},
-  {"id": "e02", "tipo": "especie", "flor": "girasol", "estado": "pendiente",
-   "idea": "Conoce el girasol: originario de América del Norte (incluido México); de sus semillas se saca aceite; necesita sol pleno."},
-  {"id": "e03", "tipo": "especie", "flor": "tulipan", "estado": "pendiente",
-   "idea": "Conoce el tulipán: viene de Asia central y Turquía, aunque lo asociamos con Holanda; nace de un bulbo; florece en primavera."},
-  {"id": "e04", "tipo": "especie", "flor": "orquidea", "estado": "pendiente",
-   "idea": "Conoce la orquídea Phalaenopsis (orquídea mariposa): la más común en casa; su flor puede durar semanas o incluso meses."},
-  {"id": "e05", "tipo": "especie", "flor": "cempasuchil", "estado": "pendiente",
-   "idea": "Conoce el cempasúchil: flor mexicana del Día de Muertos; su color y olor guían el camino en las ofrendas según la tradición."},
-  {"id": "e06", "tipo": "especie", "flor": "margarita", "estado": "pendiente",
-   "idea": "Conoce la margarita: centro amarillo y pétalos blancos; muy resistente; florece mucho tiempo si le quitas las flores secas."},
-  {"id": "e07", "tipo": "especie", "flor": "lavanda", "estado": "pendiente",
-   "idea": "Conoce la lavanda: originaria del Mediterráneo; su aroma se usa en jabones y perfumes; ama el sol y la tierra seca."},
-  {"id": "e08", "tipo": "especie", "flor": "nochebuena", "estado": "pendiente",
-   "idea": "Conoce la nochebuena: mexicana, de nombre científico Euphorbia pulcherrima; hay rojas, blancas, rosas y jaspeadas."},
-  {"id": "e09", "tipo": "especie", "flor": "rosa", "color": [0.95, 0.75, 0.05], "estado": "pendiente",
-   "idea": "Rosas de colores: rojas, rosas, blancas, amarillas, naranjas... (sin afirmar significados como hechos: 'se suele regalar...')."},
-  {"id": "e10", "tipo": "especie", "flor": "tulipan", "color": [0.55, 0.2, 0.85], "estado": "pendiente",
-   "idea": "Tulipanes de muchos colores: hay miles de variedades registradas, desde blancos hasta casi negros."},
-  {"id": "e11", "tipo": "especie", "flor": "orquidea", "color": [0.98, 0.98, 0.98], "estado": "pendiente",
-   "idea": "En México hay más de mil especies de orquídeas silvestres, muchas protegidas: compra solo de viveros legales."},
-  {"id": "e12", "tipo": "especie", "flor": "girasol", "estado": "pendiente",
-   "idea": "Hay girasoles enanos para maceta y otros que superan los 3 metros de altura."}
+  {
+   "id": "d01",
+   "tipo": "dato",
+   "flor": "nochebuena",
+   "estado": "hecho",
+   "fecha": "2026-12-21",
+   "idea": "Lo rojo de la nochebuena no son pétalos: son brácteas (hojas). Las flores reales son los botoncitos amarillos del centro (ciatios). Es mexicana; en náhuatl cuetlaxóchitl."
+  },
+  {
+   "id": "d02",
+   "tipo": "dato",
+   "flor": "girasol",
+   "estado": "pendiente",
+   "idea": "Los girasoles jóvenes siguen al sol de este a oeste durante el día y de noche se regresan al este. Ya adultos se quedan mirando al este."
+  },
+  {
+   "id": "d03",
+   "tipo": "dato",
+   "flor": "rosa",
+   "estado": "hecho",
+   "idea": "La rosa es pariente de la manzana, la fresa, la pera y el durazno: todas son de la familia de las rosáceas.",
+   "fecha": "2026-12-20"
+  },
+  {
+   "id": "d04",
+   "tipo": "dato",
+   "flor": "tulipan",
+   "estado": "pendiente",
+   "idea": "Los tulipanes siguen creciendo en el florero después de cortados (pueden crecer algunos centímetros) y se doblan buscando la luz."
+  },
+  {
+   "id": "d05",
+   "tipo": "dato",
+   "flor": "orquidea",
+   "estado": "pendiente",
+   "idea": "La vainilla es el fruto de una orquídea, y es originaria de México (Totonacapan, Veracruz)."
+  },
+  {
+   "id": "d06",
+   "tipo": "dato",
+   "flor": "girasol",
+   "estado": "pendiente",
+   "idea": "Un girasol no es una sola flor: el centro está formado por cientos de florecitas diminutas acomodadas en espiral."
+  },
+  {
+   "id": "d07",
+   "tipo": "dato",
+   "flor": "orquidea",
+   "estado": "pendiente",
+   "idea": "Las orquídeas son una de las familias de plantas con flor más grandes del mundo: se conocen más de 25 mil especies."
+  },
+  {
+   "id": "d08",
+   "tipo": "dato",
+   "flor": "cempasuchil",
+   "estado": "pendiente",
+   "idea": "El cempasúchil es originario de México y su nombre viene del náhuatl; se suele traducir como 'flor de veinte pétalos' (muchos pétalos)."
+  },
+  {
+   "id": "d09",
+   "tipo": "dato",
+   "flor": "tulipan",
+   "estado": "pendiente",
+   "idea": "En Holanda, en el siglo XVII, algunos bulbos de tulipán se vendieron a precios altísimos: a esa fiebre se le llama 'tulipomanía'."
+  },
+  {
+   "id": "d10",
+   "tipo": "dato",
+   "flor": "lavanda",
+   "estado": "pendiente",
+   "idea": "La lavanda es de la familia de la menta (lamiáceas) y a las abejas les encanta."
+  },
+  {
+   "id": "d11",
+   "tipo": "dato",
+   "flor": "margarita",
+   "estado": "pendiente",
+   "idea": "La margarita, igual que el girasol, es de la familia de las asteráceas: su centro amarillo son muchas florecitas juntas."
+  },
+  {
+   "id": "d12",
+   "tipo": "dato",
+   "flor": "nochebuena",
+   "estado": "pendiente",
+   "idea": "La nochebuena se pinta de rojo cuando los días son cortos y las noches largas (invierno): necesita muchas horas de oscuridad."
+  },
+  {
+   "id": "c01",
+   "tipo": "cuidado",
+   "flor": "nochebuena",
+   "recipiente": "maceta",
+   "estado": "pendiente",
+   "idea": "Para que tu nochebuena dure: riega solo cuando la tierra esté seca al tacto, sin encharcar; ponla con mucha luz pero sin sol directo y lejos de corrientes de aire frío."
+  },
+  {
+   "id": "c02",
+   "tipo": "cuidado",
+   "flor": "rosa",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "Corta los tallos en diagonal (más superficie para tomar agua) y cambia el agua del florero cada 2 días."
+  },
+  {
+   "id": "c03",
+   "tipo": "cuidado",
+   "flor": "tulipan",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "Quita las hojas que queden bajo el agua: se pudren y llenan el agua de bacterias que marchitan las flores."
+  },
+  {
+   "id": "c04",
+   "tipo": "cuidado",
+   "flor": "margarita",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "Aleja tus flores de la fruta: la fruta madura suelta etileno, un gas que las marchita más rápido."
+  },
+  {
+   "id": "c05",
+   "tipo": "cuidado",
+   "flor": "orquidea",
+   "recipiente": "maceta",
+   "estado": "pendiente",
+   "idea": "Orquídea: riega más o menos una vez por semana (por inmersión unos 10 minutos y deja escurrir bien), con luz brillante pero indirecta. El exceso de agua pudre sus raíces."
+  },
+  {
+   "id": "c06",
+   "tipo": "cuidado",
+   "flor": "girasol",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "Los girasoles toman mucha agua: ponlos en un florero alto con bastante agua y revisa el nivel diario."
+  },
+  {
+   "id": "c07",
+   "tipo": "cuidado",
+   "flor": "rosa",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "Si tus rosas se agachan: recorta el tallo bajo el agua y déjalas un rato en agua para que se rehidraten."
+  },
+  {
+   "id": "c08",
+   "tipo": "cuidado",
+   "flor": "lavanda",
+   "recipiente": "maceta",
+   "estado": "pendiente",
+   "idea": "La lavanda quiere mucho sol y poca agua: tierra que drene bien y riego solo cuando esté seca. El exceso de agua la mata."
+  },
+  {
+   "id": "c09",
+   "tipo": "cuidado",
+   "flor": "tulipan",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "No pongas tus flores junto a la ventana con sol directo, la estufa o la calefacción: el calor las marchita."
+  },
+  {
+   "id": "c10",
+   "tipo": "cuidado",
+   "flor": "cempasuchil",
+   "recipiente": "maceta",
+   "estado": "pendiente",
+   "idea": "Cempasúchil en maceta: sol pleno y quítale las flores secas para que siga sacando nuevas."
+  },
+  {
+   "id": "c11",
+   "tipo": "cuidado",
+   "flor": "margarita",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "Lava bien el florero con agua y jabón antes de usarlo: las bacterias que quedan acortan la vida de las flores."
+  },
+  {
+   "id": "c12",
+   "tipo": "cuidado",
+   "flor": "rosa",
+   "recipiente": "florero",
+   "estado": "pendiente",
+   "idea": "Usa agua a temperatura ambiente o fresca en el florero y corta 1-2 cm del tallo cada que cambies el agua."
+  },
+  {
+   "id": "e01",
+   "tipo": "especie",
+   "flor": "rosa",
+   "estado": "pendiente",
+   "idea": "Conoce la rosa: hay miles de variedades; se cultiva desde hace miles de años; tip: necesita sol varias horas al día."
+  },
+  {
+   "id": "e02",
+   "tipo": "especie",
+   "flor": "girasol",
+   "estado": "pendiente",
+   "idea": "Conoce el girasol: originario de América del Norte (incluido México); de sus semillas se saca aceite; necesita sol pleno."
+  },
+  {
+   "id": "e03",
+   "tipo": "especie",
+   "flor": "tulipan",
+   "estado": "pendiente",
+   "idea": "Conoce el tulipán: viene de Asia central y Turquía, aunque lo asociamos con Holanda; nace de un bulbo; florece en primavera."
+  },
+  {
+   "id": "e04",
+   "tipo": "especie",
+   "flor": "orquidea",
+   "estado": "pendiente",
+   "idea": "Conoce la orquídea Phalaenopsis (orquídea mariposa): la más común en casa; su flor puede durar semanas o incluso meses."
+  },
+  {
+   "id": "e05",
+   "tipo": "especie",
+   "flor": "cempasuchil",
+   "estado": "pendiente",
+   "idea": "Conoce el cempasúchil: flor mexicana del Día de Muertos; su color y olor guían el camino en las ofrendas según la tradición."
+  },
+  {
+   "id": "e06",
+   "tipo": "especie",
+   "flor": "margarita",
+   "estado": "pendiente",
+   "idea": "Conoce la margarita: centro amarillo y pétalos blancos; muy resistente; florece mucho tiempo si le quitas las flores secas."
+  },
+  {
+   "id": "e07",
+   "tipo": "especie",
+   "flor": "lavanda",
+   "estado": "pendiente",
+   "idea": "Conoce la lavanda: originaria del Mediterráneo; su aroma se usa en jabones y perfumes; ama el sol y la tierra seca."
+  },
+  {
+   "id": "e08",
+   "tipo": "especie",
+   "flor": "nochebuena",
+   "estado": "pendiente",
+   "idea": "Conoce la nochebuena: mexicana, de nombre científico Euphorbia pulcherrima; hay rojas, blancas, rosas y jaspeadas."
+  },
+  {
+   "id": "e09",
+   "tipo": "especie",
+   "flor": "rosa",
+   "color": [
+    0.95,
+    0.75,
+    0.05
+   ],
+   "estado": "pendiente",
+   "idea": "Rosas de colores: rojas, rosas, blancas, amarillas, naranjas... (sin afirmar significados como hechos: 'se suele regalar...')."
+  },
+  {
+   "id": "e10",
+   "tipo": "especie",
+   "flor": "tulipan",
+   "color": [
+    0.55,
+    0.2,
+    0.85
+   ],
+   "estado": "pendiente",
+   "idea": "Tulipanes de muchos colores: hay miles de variedades registradas, desde blancos hasta casi negros."
+  },
+  {
+   "id": "e11",
+   "tipo": "especie",
+   "flor": "orquidea",
+   "color": [
+    0.98,
+    0.98,
+    0.98
+   ],
+   "estado": "pendiente",
+   "idea": "En México hay más de mil especies de orquídeas silvestres, muchas protegidas: compra solo de viveros legales."
+  },
+  {
+   "id": "e12",
+   "tipo": "especie",
+   "flor": "girasol",
+   "estado": "pendiente",
+   "idea": "Hay girasoles enanos para maceta y otros que superan los 3 metros de altura."
+  }
  ]
 }

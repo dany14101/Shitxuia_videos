@@ -1,0 +1,10 @@
+{"flor":"rosa","tema":"dato","recipiente":"florero","semilla":354,
+ "gancho":"La rosa es PRIMA de la manzana",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0},
+  {"accion":"gira","dur":2.0,"texto":"Son de la misma familia: las rosáceas"},
+  {"accion":"acerca","dur":2.2,"texto":"También la fresa, la pera y el durazno","badge":"FAMILIA"},
+  {"accion":"pregunta","dur":1.6,"texto":"¿Lo sabías?"},
+  {"accion":"lluvia_petalos","dur":3.2,"texto":"¡Una familia muy dulce!","badge":"¡QUÉ DULCE!"}
+ ]}

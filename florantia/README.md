@@ -1,7 +1,7 @@
 # Florantia: videos 3D de flores
 
 Videos verticales 1080x1920 de flores 3D animadas para la florería **Florantia** (sin personaje).
-Salen lunes (dato curioso), miércoles (cuidados) y viernes (conoce la flor), listos a las 11:00 am (hora de Ciudad de México) para aprobación.
+Sale uno diario: lunes, jueves y domingo dato curioso; martes y viernes cuidados; miércoles y sábado conoce la flor. Listo a las 11:00 am (hora de Ciudad de México) para aprobación.
 
 - Motor: `render3d/flores3d.py` (lee su encabezado: flores, acciones y formato del guion).
 - Temas: `florantia/temas.json` (primer tema `pendiente` del tipo del día; al terminar se marca `hecho` con la fecha).
@@ -10,7 +10,7 @@ Salen lunes (dato curioso), miércoles (cuidados) y viernes (conoce la flor), li
 
 ## Hacer un video
 1. `pip install bpy pillow numpy --break-system-packages` (Blender como módulo) y ffmpeg.
-2. Guion: 4-6 escenas, 10-12 s, primera escena fuerte (`florece` o `brota`), dato o giro antes del segundo 9, textos cortos (máx. ~9 palabras por tarjeta), gancho de máx. 8 palabras. La última escena dura 3 s o más porque su último 1.6 s lo ocupa la tarjeta de cierre.
+2. Guion: cierre siempre "Síguenos para ver más flores" (sin mencionar días). 4-6 escenas, 10-12 s, primera escena fuerte (`florece` o `brota`), dato o giro antes del segundo 9, textos cortos (máx. ~9 palabras por tarjeta), gancho de máx. 8 palabras. La última escena dura 3 s o más porque su último 1.6 s lo ocupa la tarjeta de cierre.
 3. Revisión rápida: `python3 render3d/flores3d.py guion.json --vista carpeta` (~1 min). Mira que la flor se vea y que los textos no la tapen.
 4. Video: `python3 render3d/flores3d.py guion.json florantia/videos/AAAA-MM-DD/flor.mp4` (~25-30 min en segundo plano; si se cae, vuelve a lanzarlo: reaprovecha cuadros).
 5. Revisa 3 cuadros del MP4 con ffmpeg y que tenga audio.

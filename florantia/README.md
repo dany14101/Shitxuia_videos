@@ -17,5 +17,10 @@ Salen lunes (dato curioso), miércoles (cuidados) y viernes (conoce la flor), li
 
 ## Reglas
 - Datos verdaderos: si un dato no es seguro, se verifica en fuentes confiables o no se usa. Nada médico (no decir que una flor "cura").
-- No se publica nada sin aprobación explícita. Las cuentas de Instagram y Facebook de Florantia están pendientes de conectar.
+- No se publica nada sin aprobación explícita.
+
+## Redes de Florantia
+- Instagram: @florantia_slp (https://www.instagram.com/florantia_slp/) — se conecta por Windsor.ai (vidIQ solo admite una cuenta de Instagram y la ocupa Shitxuia).
+- Facebook: página florantia.slp (https://www.facebook.com/florantia.slp) — se conecta por vidIQ (Facebook Pages).
+- Nunca publicar contenido de Florantia en las cuentas de Shitxuia.
 - Música: solo la original del motor; la canción de tendencia se elige en la app al publicar.

@@ -20,7 +20,7 @@ Salen lunes (dato curioso), miércoles (cuidados) y viernes (conoce la flor), li
 - No se publica nada sin aprobación explícita.
 
 ## Redes de Florantia
-- Instagram: @florantia_slp (https://www.instagram.com/florantia_slp/) — se conecta por Windsor.ai (vidIQ solo admite una cuenta de Instagram y la ocupa Shitxuia).
+- Instagram: @florantia_slp (https://www.instagram.com/florantia_slp/) — CONECTADO en Windsor.ai (conector instagram, cuenta 17841459765584454). Publicar con instagram_create_video_post solo con aprobación.
 - Facebook: página florantia.slp (https://www.facebook.com/florantia.slp) — se conecta por vidIQ (Facebook Pages).
 - Nunca publicar contenido de Florantia en las cuentas de Shitxuia.
 - Música: solo la original del motor; la canción de tendencia se elige en la app al publicar.

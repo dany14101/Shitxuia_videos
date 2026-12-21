@@ -20,6 +20,7 @@ Sale uno diario: lunes, jueves y domingo dato curioso; martes y viernes cuidados
 - No se publica nada sin aprobación explícita.
 
 ## Redes de Florantia
+- Regla del usuario: TODOS los reels de Florantia se suben también a la página de Facebook Florantia-SLP, que es la página de datos curiosos de flores.
 - Instagram: @florantia_slp (https://www.instagram.com/florantia_slp/) — CONECTADO en Windsor.ai (conector instagram, cuenta 17841459765584454). Publicar con instagram_create_video_post solo con aprobación.
 - Facebook: página Florantia-SLP, CONECTADA en vidIQ (FACEBOOK_PAGES, platformAccountId 1514206065108339). Publicar con vidiq_video_upload + vidiq_social_post_draft_create (solo esa cuenta) + vidiq_social_post_publish. El perfil personal florantia.slp no se usa para publicar.
 - Nunca publicar contenido de Florantia en las cuentas de Shitxuia.

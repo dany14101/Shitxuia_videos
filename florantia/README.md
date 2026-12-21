@@ -21,6 +21,6 @@ Sale uno diario: lunes, jueves y domingo dato curioso; martes y viernes cuidados
 
 ## Redes de Florantia
 - Instagram: @florantia_slp (https://www.instagram.com/florantia_slp/) — CONECTADO en Windsor.ai (conector instagram, cuenta 17841459765584454). Publicar con instagram_create_video_post solo con aprobación.
-- Facebook: florantia.slp (https://www.facebook.com/florantia.slp) es un PERFIL personal, no una página: ninguna app puede publicar ahí. En el Centro de cuentas de Meta ya está activado compartir automáticamente historias y publicaciones de florantia_slp en ese Facebook (confirmar tras la primera publicación si también pasa con lo publicado por Windsor.ai).
+- Facebook: página Florantia-SLP, CONECTADA en vidIQ (FACEBOOK_PAGES, platformAccountId 1514206065108339). Publicar con vidiq_video_upload + vidiq_social_post_draft_create (solo esa cuenta) + vidiq_social_post_publish. El perfil personal florantia.slp no se usa para publicar.
 - Nunca publicar contenido de Florantia en las cuentas de Shitxuia.
 - Música: solo la original del motor; la canción de tendencia se elige en la app al publicar.

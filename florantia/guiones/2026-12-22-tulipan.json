@@ -1,0 +1,10 @@
+{"flor":"tulipan","tema":"cuidado","recipiente":"florero","semilla":356,
+ "gancho":"El ERROR que marchita tus tulipanes",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"¿Tus tulipanes duran muy poco?"},
+  {"accion":"marchita","dur":2.0,"texto":"Las hojas bajo el agua se pudren","badge":"OJO"},
+  {"accion":"tijeras","dur":2.0,"texto":"Quita las hojas que queden sumergidas","badge":"TIP"},
+  {"accion":"revive","dur":2.0,"texto":"Agua más limpia, flores que duran más"},
+  {"accion":"lluvia_petalos","dur":3.0,"texto":"Y cambia el agua si se ve turbia"}
+ ]}

@@ -100,16 +100,18 @@
    "tipo": "cuidado",
    "flor": "rosa",
    "recipiente": "florero",
-   "estado": "pendiente",
-   "idea": "Corta los tallos en diagonal (más superficie para tomar agua) y cambia el agua del florero cada 2 días."
+   "estado": "descartado",
+   "idea": "Corta los tallos en diagonal (más superficie para tomar agua) y cambia el agua del florero cada 2 días.",
+   "nota": "2026-12-22: lo del corte en diagonal \"da más superficie\" no se sostiene (NC State Extension lo llama mito) y no hay respaldo para \"cada 2 días\"."
   },
   {
    "id": "c03",
    "tipo": "cuidado",
    "flor": "tulipan",
    "recipiente": "florero",
-   "estado": "pendiente",
-   "idea": "Quita las hojas que queden bajo el agua: se pudren y llenan el agua de bacterias que marchitan las flores."
+   "estado": "hecho",
+   "idea": "Quita las hojas que queden bajo el agua: se pudren y llenan el agua de bacterias que marchitan las flores.",
+   "fecha": "2026-12-22"
   },
   {
    "id": "c04",

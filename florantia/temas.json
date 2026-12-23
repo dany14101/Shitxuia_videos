@@ -189,8 +189,9 @@
    "id": "e01",
    "tipo": "especie",
    "flor": "rosa",
-   "estado": "pendiente",
-   "idea": "Conoce la rosa: hay miles de variedades; se cultiva desde hace miles de años; tip: necesita sol varias horas al día."
+   "estado": "hecho",
+   "idea": "Conoce la rosa: hay miles de variedades; se cultiva desde hace miles de años; tip: necesita sol varias horas al día.",
+   "fecha": "2026-12-23"
   },
   {
    "id": "e02",

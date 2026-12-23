@@ -1,0 +1,10 @@
+{"flor":"rosa","tema":"especie","recipiente":"maceta","semilla":357,
+ "gancho":"Hay MILES de rosas distintas",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"Conoce la rosa"},
+  {"accion":"ramo","dur":2.2,"texto":"Existen miles de variedades de rosa","badge":"MILES"},
+  {"accion":"gira","dur":2.0,"texto":"Se cultiva desde hace miles de años","badge":"HISTORIA"},
+  {"accion":"sol","dur":2.4,"texto":"Tip: dale al menos 6 horas de sol","badge":"TIP"},
+  {"accion":"lluvia_petalos","dur":3.2,"texto":"¿Cuál es tu color favorito?","badge":"¿Y TÚ?"}
+ ]}

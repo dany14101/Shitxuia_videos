@@ -13,8 +13,9 @@
    "id": "d02",
    "tipo": "dato",
    "flor": "girasol",
-   "estado": "pendiente",
-   "idea": "Los girasoles jóvenes siguen al sol de este a oeste durante el día y de noche se regresan al este. Ya adultos se quedan mirando al este."
+   "estado": "hecho",
+   "idea": "Los girasoles jóvenes siguen al sol de este a oeste durante el día y de noche se regresan al este. Ya adultos se quedan mirando al este.",
+   "fecha": "2026-12-24"
   },
   {
    "id": "d03",

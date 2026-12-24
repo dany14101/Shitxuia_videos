@@ -1,0 +1,10 @@
+{"flor":"girasol","tema":"dato","recipiente":"maceta","semilla":358,
+ "gancho":"Los girasoles GIRAN de noche",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"Los girasoles jóvenes siguen al sol"},
+  {"accion":"sol","dur":2.4,"texto":"De día giran del este al oeste","badge":"DE DÍA"},
+  {"accion":"gira","dur":2.0,"texto":"De noche se regresan hacia el este","badge":"DE NOCHE"},
+  {"accion":"pose","dur":1.6,"texto":"De adultos, ya solo miran al este","badge":"ADULTOS"},
+  {"accion":"lluvia_petalos","dur":3.2,"texto":"¿Lo sabías?","badge":"¡INCREÍBLE!"}
+ ]}

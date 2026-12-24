@@ -1,7 +1,7 @@
 # Florantia: videos 3D de flores
 
 Videos verticales 1080x1920 de flores 3D animadas para la florería **Florantia** (sin personaje).
-Sale uno diario y TODOS son de DATOS CURIOSOS de flores. Listo a las 11:00 am (hora de Ciudad de México) para aprobación.
+Sale uno diario: lunes, jueves y domingo dato curioso; martes y viernes cuidados; miércoles y sábado conoce la flor. Listo a las 11:00 am (hora de Ciudad de México) para aprobación.
 
 - Motor: `render3d/flores3d.py` (lee su encabezado: flores, acciones y formato del guion).
 - Temas: `florantia/temas.json` (primer tema `pendiente` del tipo del día; al terminar se marca `hecho` con la fecha).

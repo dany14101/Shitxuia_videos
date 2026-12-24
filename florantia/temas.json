@@ -1,5 +1,5 @@
 {
- "reglas": "Diario: lunes, jueves y domingo = dato; martes y viernes = cuidado; miércoles y sábado = especie. Toma el primer tema 'pendiente' del tipo del día, haz el video y cámbialo a 'hecho' con la fecha. Si se acaban, agrega temas nuevos verificando los datos en fuentes confiables antes de usarlos.",
+ "reglas": "Todos los días = DATO CURIOSO (tema 'dato'). Toma el primer tema 'pendiente' sin repetir la flor de ayer, conviértelo en dato curioso ('¿Sabías que...?') y márcalo 'hecho' con la fecha. Los temas con tipo_original cuidado/especie también se cuentan como dato curioso. Si quedan menos de 5 pendientes, agrega datos nuevos verificados con fuentes confiables.",
  "temas": [
   {
    "id": "d01",
@@ -90,11 +90,12 @@
   },
   {
    "id": "c01",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "nochebuena",
    "recipiente": "maceta",
    "estado": "pendiente",
-   "idea": "Para que tu nochebuena dure: riega solo cuando la tierra esté seca al tacto, sin encharcar; ponla con mucha luz pero sin sol directo y lejos de corrientes de aire frío."
+   "idea": "Para que tu nochebuena dure: riega solo cuando la tierra esté seca al tacto, sin encharcar; ponla con mucha luz pero sin sol directo y lejos de corrientes de aire frío.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c02",
@@ -116,75 +117,84 @@
   },
   {
    "id": "c04",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "margarita",
    "recipiente": "florero",
    "estado": "pendiente",
-   "idea": "Aleja tus flores de la fruta: la fruta madura suelta etileno, un gas que las marchita más rápido."
+   "idea": "Aleja tus flores de la fruta: la fruta madura suelta etileno, un gas que las marchita más rápido.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c05",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "orquidea",
    "recipiente": "maceta",
    "estado": "pendiente",
-   "idea": "Orquídea: riega más o menos una vez por semana (por inmersión unos 10 minutos y deja escurrir bien), con luz brillante pero indirecta. El exceso de agua pudre sus raíces."
+   "idea": "Orquídea: riega más o menos una vez por semana (por inmersión unos 10 minutos y deja escurrir bien), con luz brillante pero indirecta. El exceso de agua pudre sus raíces.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c06",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "girasol",
    "recipiente": "florero",
    "estado": "pendiente",
-   "idea": "Los girasoles toman mucha agua: ponlos en un florero alto con bastante agua y revisa el nivel diario."
+   "idea": "Los girasoles toman mucha agua: ponlos en un florero alto con bastante agua y revisa el nivel diario.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c07",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "rosa",
    "recipiente": "florero",
    "estado": "pendiente",
-   "idea": "Si tus rosas se agachan: recorta el tallo bajo el agua y déjalas un rato en agua para que se rehidraten."
+   "idea": "Si tus rosas se agachan: recorta el tallo bajo el agua y déjalas un rato en agua para que se rehidraten.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c08",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "lavanda",
    "recipiente": "maceta",
    "estado": "pendiente",
-   "idea": "La lavanda quiere mucho sol y poca agua: tierra que drene bien y riego solo cuando esté seca. El exceso de agua la mata."
+   "idea": "La lavanda quiere mucho sol y poca agua: tierra que drene bien y riego solo cuando esté seca. El exceso de agua la mata.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c09",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "tulipan",
    "recipiente": "florero",
    "estado": "pendiente",
-   "idea": "No pongas tus flores junto a la ventana con sol directo, la estufa o la calefacción: el calor las marchita."
+   "idea": "No pongas tus flores junto a la ventana con sol directo, la estufa o la calefacción: el calor las marchita.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c10",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "cempasuchil",
    "recipiente": "maceta",
    "estado": "pendiente",
-   "idea": "Cempasúchil en maceta: sol pleno y quítale las flores secas para que siga sacando nuevas."
+   "idea": "Cempasúchil en maceta: sol pleno y quítale las flores secas para que siga sacando nuevas.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c11",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "margarita",
    "recipiente": "florero",
    "estado": "pendiente",
-   "idea": "Lava bien el florero con agua y jabón antes de usarlo: las bacterias que quedan acortan la vida de las flores."
+   "idea": "Lava bien el florero con agua y jabón antes de usarlo: las bacterias que quedan acortan la vida de las flores.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "c12",
-   "tipo": "cuidado",
+   "tipo": "dato",
    "flor": "rosa",
    "recipiente": "florero",
    "estado": "pendiente",
-   "idea": "Usa agua a temperatura ambiente o fresca en el florero y corta 1-2 cm del tallo cada que cambies el agua."
+   "idea": "Usa agua a temperatura ambiente o fresca en el florero y corta 1-2 cm del tallo cada que cambies el agua.",
+   "tipo_original": "cuidado"
   },
   {
    "id": "e01",
@@ -196,56 +206,63 @@
   },
   {
    "id": "e02",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "girasol",
    "estado": "pendiente",
-   "idea": "Conoce el girasol: originario de América del Norte (incluido México); de sus semillas se saca aceite; necesita sol pleno."
+   "idea": "Conoce el girasol: originario de América del Norte (incluido México); de sus semillas se saca aceite; necesita sol pleno.",
+   "tipo_original": "especie"
   },
   {
    "id": "e03",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "tulipan",
    "estado": "pendiente",
-   "idea": "Conoce el tulipán: viene de Asia central y Turquía, aunque lo asociamos con Holanda; nace de un bulbo; florece en primavera."
+   "idea": "Conoce el tulipán: viene de Asia central y Turquía, aunque lo asociamos con Holanda; nace de un bulbo; florece en primavera.",
+   "tipo_original": "especie"
   },
   {
    "id": "e04",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "orquidea",
    "estado": "pendiente",
-   "idea": "Conoce la orquídea Phalaenopsis (orquídea mariposa): la más común en casa; su flor puede durar semanas o incluso meses."
+   "idea": "Conoce la orquídea Phalaenopsis (orquídea mariposa): la más común en casa; su flor puede durar semanas o incluso meses.",
+   "tipo_original": "especie"
   },
   {
    "id": "e05",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "cempasuchil",
    "estado": "pendiente",
-   "idea": "Conoce el cempasúchil: flor mexicana del Día de Muertos; su color y olor guían el camino en las ofrendas según la tradición."
+   "idea": "Conoce el cempasúchil: flor mexicana del Día de Muertos; su color y olor guían el camino en las ofrendas según la tradición.",
+   "tipo_original": "especie"
   },
   {
    "id": "e06",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "margarita",
    "estado": "pendiente",
-   "idea": "Conoce la margarita: centro amarillo y pétalos blancos; muy resistente; florece mucho tiempo si le quitas las flores secas."
+   "idea": "Conoce la margarita: centro amarillo y pétalos blancos; muy resistente; florece mucho tiempo si le quitas las flores secas.",
+   "tipo_original": "especie"
   },
   {
    "id": "e07",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "lavanda",
    "estado": "pendiente",
-   "idea": "Conoce la lavanda: originaria del Mediterráneo; su aroma se usa en jabones y perfumes; ama el sol y la tierra seca."
+   "idea": "Conoce la lavanda: originaria del Mediterráneo; su aroma se usa en jabones y perfumes; ama el sol y la tierra seca.",
+   "tipo_original": "especie"
   },
   {
    "id": "e08",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "nochebuena",
    "estado": "pendiente",
-   "idea": "Conoce la nochebuena: mexicana, de nombre científico Euphorbia pulcherrima; hay rojas, blancas, rosas y jaspeadas."
+   "idea": "Conoce la nochebuena: mexicana, de nombre científico Euphorbia pulcherrima; hay rojas, blancas, rosas y jaspeadas.",
+   "tipo_original": "especie"
   },
   {
    "id": "e09",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "rosa",
    "color": [
     0.95,
@@ -253,11 +270,12 @@
     0.05
    ],
    "estado": "pendiente",
-   "idea": "Rosas de colores: rojas, rosas, blancas, amarillas, naranjas... (sin afirmar significados como hechos: 'se suele regalar...')."
+   "idea": "Rosas de colores: rojas, rosas, blancas, amarillas, naranjas... (sin afirmar significados como hechos: 'se suele regalar...').",
+   "tipo_original": "especie"
   },
   {
    "id": "e10",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "tulipan",
    "color": [
     0.55,
@@ -265,11 +283,12 @@
     0.85
    ],
    "estado": "pendiente",
-   "idea": "Tulipanes de muchos colores: hay miles de variedades registradas, desde blancos hasta casi negros."
+   "idea": "Tulipanes de muchos colores: hay miles de variedades registradas, desde blancos hasta casi negros.",
+   "tipo_original": "especie"
   },
   {
    "id": "e11",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "orquidea",
    "color": [
     0.98,
@@ -277,14 +296,16 @@
     0.98
    ],
    "estado": "pendiente",
-   "idea": "En México hay más de mil especies de orquídeas silvestres, muchas protegidas: compra solo de viveros legales."
+   "idea": "En México hay más de mil especies de orquídeas silvestres, muchas protegidas: compra solo de viveros legales.",
+   "tipo_original": "especie"
   },
   {
    "id": "e12",
-   "tipo": "especie",
+   "tipo": "dato",
    "flor": "girasol",
    "estado": "pendiente",
-   "idea": "Hay girasoles enanos para maceta y otros que superan los 3 metros de altura."
+   "idea": "Hay girasoles enanos para maceta y otros que superan los 3 metros de altura.",
+   "tipo_original": "especie"
   }
  ]
 }

@@ -93,8 +93,9 @@
    "tipo": "cuidado",
    "flor": "nochebuena",
    "recipiente": "maceta",
-   "estado": "pendiente",
-   "idea": "Para que tu nochebuena dure: riega solo cuando la tierra esté seca al tacto, sin encharcar; ponla con mucha luz pero sin sol directo y lejos de corrientes de aire frío."
+   "estado": "hecho",
+   "idea": "Para que tu nochebuena dure: riega solo cuando la tierra esté seca al tacto, sin encharcar; ponla con mucha luz pero sin sol directo y lejos de corrientes de aire frío.",
+   "fecha": "2026-12-25"
   },
   {
    "id": "c02",

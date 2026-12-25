@@ -1,0 +1,10 @@
+{"flor":"nochebuena","tema":"cuidado","recipiente":"maceta","semilla":359,
+ "gancho":"Así tu nochebuena llega VIVA a enero",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"¿Tu nochebuena se cae después de Navidad?"},
+  {"accion":"riega","dur":2.6,"texto":"Riega solo cuando la tierra esté seca","badge":"RIEGO"},
+  {"accion":"marchita","dur":2.0,"texto":"El exceso de agua pudre sus raíces","badge":"OJO"},
+  {"accion":"sol","dur":2.2,"texto":"Dale luz, pero no sol directo","badge":"LUZ"},
+  {"accion":"revive","dur":3.2,"texto":"Y lejos de corrientes de aire frío","badge":"TIP"}
+ ]}

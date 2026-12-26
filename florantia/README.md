@@ -17,7 +17,7 @@ Sale uno diario: lunes, jueves y domingo dato curioso; martes y viernes cuidados
 
 ## Reglas
 - Datos verdaderos: si un dato no es seguro, se verifica en fuentes confiables o no se usa. Nada médico (no decir que una flor "cura").
-- No se publica nada sin aprobación explícita.
+- Aprobación: el video diario se manda al usuario; si no contesta en 30 minutos, se publica solo (regla del usuario, 25 dic 2026).
 
 ## Redes de Florantia
 - Regla del usuario: TODOS los reels de Florantia se suben también a la página de Facebook Florantia-SLP, que es la página de datos curiosos de flores.

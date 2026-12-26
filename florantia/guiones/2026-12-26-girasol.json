@@ -1,0 +1,10 @@
+{"flor":"girasol","tema":"especie","recipiente":"maceta","semilla":360,
+ "gancho":"El girasol es más MEXICANO de lo que crees",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"brota","dur":2.0,"texto":"Conoce el girasol: Helianthus annuus"},
+  {"accion":"florece","dur":2.2,"texto":"Es nativo de Norteamérica, incluido México","badge":"ORIGEN"},
+  {"accion":"acerca","dur":2.2,"texto":"De sus semillas se saca aceite","badge":"SEMILLAS"},
+  {"accion":"sol","dur":2.2,"texto":"Necesita sol pleno muchas horas al día","badge":"LUZ"},
+  {"accion":"ramo","dur":3.2,"texto":"¿Ya tienes uno en casa?","badge":"TIP"}
+ ]}

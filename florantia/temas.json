@@ -199,8 +199,9 @@
    "id": "e02",
    "tipo": "especie",
    "flor": "girasol",
-   "estado": "pendiente",
-   "idea": "Conoce el girasol: originario de América del Norte (incluido México); de sus semillas se saca aceite; necesita sol pleno."
+   "estado": "hecho",
+   "idea": "Conoce el girasol: originario de América del Norte (incluido México); de sus semillas se saca aceite; necesita sol pleno.",
+   "fecha": "2026-12-26"
   },
   {
    "id": "e03",

@@ -29,8 +29,9 @@
    "id": "d04",
    "tipo": "dato",
    "flor": "tulipan",
-   "estado": "pendiente",
-   "idea": "Los tulipanes siguen creciendo en el florero después de cortados (pueden crecer algunos centímetros) y se doblan buscando la luz."
+   "estado": "hecho",
+   "idea": "Los tulipanes siguen creciendo en el florero después de cortados (pueden crecer algunos centímetros) y se doblan buscando la luz.",
+   "fecha": "2026-12-27"
   },
   {
    "id": "d05",

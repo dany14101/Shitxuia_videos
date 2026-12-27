@@ -1,0 +1,10 @@
+{"flor":"tulipan","tema":"dato","recipiente":"florero","semilla":361,
+ "gancho":"Los tulipanes SIGUEN CRECIENDO en el florero",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"Este tulipán ya está cortado"},
+  {"accion":"tijeras","dur":2.0,"texto":"Pero en el florero sigue creciendo","badge":"¡SIGUE VIVO!"},
+  {"accion":"acerca","dur":2.2,"texto":"Puede crecer unos centímetros más","badge":"¡CRECE!"},
+  {"accion":"sol","dur":2.2,"texto":"Y se dobla buscando la luz","badge":"LUZ"},
+  {"accion":"pregunta","dur":3.2,"texto":"¿Lo sabías?","badge":"DATO"}
+ ]}

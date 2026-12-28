@@ -1,0 +1,10 @@
+{"flor":"orquidea","color":[0.95,0.92,0.62],"tema":"dato","recipiente":"maceta","semilla":362,
+ "gancho":"La VAINILLA sale de esta flor",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"Esta flor es una orquídea"},
+  {"accion":"acerca","dur":2.2,"texto":"Su fruto es la vainilla","badge":"¡VAINILLA!"},
+  {"accion":"gira","dur":2.0,"texto":"Y es originaria de México","badge":"MEXICANA"},
+  {"accion":"ramo","dur":2.2,"texto":"Del Totonacapan, en Veracruz","badge":"VERACRUZ"},
+  {"accion":"pregunta","dur":3.2,"texto":"¿Lo sabías?","badge":"DATO"}
+ ]}

@@ -37,8 +37,9 @@
    "id": "d05",
    "tipo": "dato",
    "flor": "orquidea",
-   "estado": "pendiente",
-   "idea": "La vainilla es el fruto de una orquídea, y es originaria de México (Totonacapan, Veracruz)."
+   "estado": "hecho",
+   "idea": "La vainilla es el fruto de una orquídea, y es originaria de México (Totonacapan, Veracruz).",
+   "fecha": "2026-12-28"
   },
   {
    "id": "d06",

@@ -122,8 +122,9 @@
    "tipo": "cuidado",
    "flor": "margarita",
    "recipiente": "florero",
-   "estado": "pendiente",
-   "idea": "Aleja tus flores de la fruta: la fruta madura suelta etileno, un gas que las marchita más rápido."
+   "estado": "hecho",
+   "idea": "Aleja tus flores de la fruta: la fruta madura suelta etileno, un gas que las marchita más rápido.",
+   "fecha": "2026-12-29"
   },
   {
    "id": "c05",

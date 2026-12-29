@@ -1,0 +1,10 @@
+{"flor":"margarita","tema":"cuidado","recipiente":"florero","semilla":363,
+ "gancho":"La FRUTA que marchita tus flores",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"¿Tus flores duran muy poco?"},
+  {"accion":"acerca","dur":2.0,"texto":"La fruta madura suelta un gas: etileno","badge":"OJO"},
+  {"accion":"marchita","dur":2.0,"texto":"Ese gas marchita tus flores más rápido","badge":"ETILENO"},
+  {"accion":"revive","dur":2.0,"texto":"Pon el florero lejos del frutero","badge":"TIP"},
+  {"accion":"lluvia_petalos","dur":3.0,"texto":"Y tus flores duran más"}
+ ]}

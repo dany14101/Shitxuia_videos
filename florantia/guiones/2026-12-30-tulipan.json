@@ -1,0 +1,10 @@
+{"flor":"tulipan","tema":"especie","recipiente":"florero","semilla":364,
+ "gancho":"El tulipán NO es de Holanda",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"Conoce el tulipán"},
+  {"accion":"gira","dur":2.2,"texto":"Es silvestre de Asia central","badge":"ORIGEN"},
+  {"accion":"acerca","dur":2.2,"texto":"Llegó a Europa desde Turquía","badge":"VIAJERO"},
+  {"accion":"brota","dur":2.0,"texto":"Nace de un bulbo, como una cebolla","badge":"BULBO"},
+  {"accion":"ramo","dur":3.2,"texto":"Florece en primavera","badge":"PRIMAVERA"}
+ ]}

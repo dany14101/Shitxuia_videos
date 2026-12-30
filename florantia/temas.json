@@ -210,8 +210,9 @@
    "id": "e03",
    "tipo": "especie",
    "flor": "tulipan",
-   "estado": "pendiente",
-   "idea": "Conoce el tulipán: viene de Asia central y Turquía, aunque lo asociamos con Holanda; nace de un bulbo; florece en primavera."
+   "estado": "hecho",
+   "idea": "Conoce el tulipán: viene de Asia central y Turquía, aunque lo asociamos con Holanda; nace de un bulbo; florece en primavera.",
+   "fecha": "2026-12-30"
   },
   {
    "id": "e04",

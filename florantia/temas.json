@@ -45,8 +45,9 @@
    "id": "d06",
    "tipo": "dato",
    "flor": "girasol",
-   "estado": "pendiente",
-   "idea": "Un girasol no es una sola flor: el centro está formado por cientos de florecitas diminutas acomodadas en espiral."
+   "estado": "hecho",
+   "idea": "Un girasol no es una sola flor: el centro está formado por cientos de florecitas diminutas acomodadas en espiral.",
+   "fecha": "2026-12-31"
   },
   {
    "id": "d07",

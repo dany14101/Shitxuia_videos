@@ -1,0 +1,10 @@
+{"flor":"girasol","tema":"dato","recipiente":"florero","semilla":365,
+ "gancho":"Un girasol NO es una sola flor",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"Parece una sola flor, ¿verdad?"},
+  {"accion":"acerca","dur":2.4,"texto":"Su centro son cientos de florecitas diminutas","badge":"MIRA BIEN"},
+  {"accion":"gira","dur":2.0,"texto":"Acomodadas en espirales","badge":"ESPIRALES"},
+  {"accion":"pregunta","dur":1.6,"texto":"Cada florecita del centro da una semilla"},
+  {"accion":"ramo","dur":3.2,"texto":"¿Lo sabías?","badge":"¡INCREÍBLE!"}
+ ]}

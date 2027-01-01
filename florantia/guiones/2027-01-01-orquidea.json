@@ -1,0 +1,10 @@
+{"flor":"orquidea","tema":"cuidado","recipiente":"maceta","semilla":1,
+ "gancho":"Tu orquídea NO necesita tanta agua",
+ "cierre":"Síguenos para ver más flores",
+ "escenas":[
+  {"accion":"florece","dur":2.0,"texto":"Así se cuida una orquídea"},
+  {"accion":"riega","dur":2.6,"texto":"Riégala más o menos una vez por semana","badge":"RIEGO"},
+  {"accion":"marchita","dur":2.0,"texto":"Si se encharca, sus raíces se pudren","badge":"OJO"},
+  {"accion":"revive","dur":1.8,"texto":"Deja escurrir bien toda el agua","badge":"ESCURRE"},
+  {"accion":"acerca","dur":3.2,"texto":"Luz brillante, pero sin sol directo","badge":"LUZ"}
+ ]}

@@ -132,8 +132,9 @@
    "tipo": "cuidado",
    "flor": "orquidea",
    "recipiente": "maceta",
-   "estado": "pendiente",
-   "idea": "Orquídea: riega más o menos una vez por semana (por inmersión unos 10 minutos y deja escurrir bien), con luz brillante pero indirecta. El exceso de agua pudre sus raíces."
+   "estado": "hecho",
+   "idea": "Orquídea: riega más o menos una vez por semana (por inmersión unos 10 minutos y deja escurrir bien), con luz brillante pero indirecta. El exceso de agua pudre sus raíces.",
+   "fecha": "2027-01-01"
   },
   {
    "id": "c06",
